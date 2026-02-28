@@ -1,0 +1,9 @@
+_dataset/
+__pycache__/
+*.ipynb_checkpoints
+*.log
+*.h5
+*.pt
+*.pth
+*.ckpt
+*.onnx
